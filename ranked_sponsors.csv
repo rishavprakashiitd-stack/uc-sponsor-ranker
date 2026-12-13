@@ -1,0 +1,233 @@
+rank,sponsor,type,score,active,just_finished,total_trials,latest_start,reason,trial_ids
+1,Eli Lilly and Company,Industry,13.0,4,0,6,2026-05-04,4 trials running now (3 recruiting); plus 2 older completed,NCT07186101 NCT07483073 NCT07415044 NCT04004611 NCT06598943 NCT02589665
+2,"Janssen Research & Development, LLC",Industry,10.0,2,1,8,2023-10-09,"2 trials running now (1 recruiting); 1 finished in the last 2 years, so a next trial is likely being planned; plus 4 older completed",NCT01959282 NCT03662542 NCT00488774 NCT01988961 NCT06049017 NCT04033445 NCT00487539 NCT05242484
+3,AbbVie,Industry,9.5,2,1,7,2026-07-31,"2 trials running now (1 recruiting); 1 finished in the last 2 years, so a next trial is likely being planned; plus 3 older completed",NCT03695185 NCT02819635 NCT05785715 NCT07697456 NCT05570006 NCT06257875 NCT03398148
+4,Pfizer,Industry,9.0,2,0,10,2026-05-28,2 trials running now (2 recruiting); plus 6 older completed,NCT00787202 NCT01284062 NCT04209556 NCT05061446 NCT05287126 NCT07470879 NCT03269695 NCT04607837 NCT01240915 NCT02958865
+5,Takeda,Industry,8.5,2,1,5,2025-05-28,"2 trials running now (1 recruiting); 1 finished in the last 2 years, so a next trial is likely being planned; plus 1 older completed",NCT06254950 NCT02913508 NCT03196427 NCT06764615 NCT03138655
+6,Sanofi,Industry,6.5,2,0,8,2026-05-19,2 trials running now; plus 1 older completed,NCT01861249 NCT06867094 NCT07222189 NCT06975722 NCT05731128 NCT05588843 NCT01659138 NCT00232258
+7,"Spyre Therapeutics, Inc.",Industry,6.0,2,0,2,2026-06-08,2 trials running now (1 recruiting),NCT07012395 NCT07652294
+8,Gilead Sciences,Industry,6.0,2,0,4,2024-03-27,2 trials running now,NCT02520284 NCT04130919 NCT06029972 NCT06290934
+9,Tanta University,Academic/other,5.75,5,3,12,2026-11-30,"5 trials running now (4 recruiting); 3 finished in the last 2 years, so a next trial is likely being planned; plus 4 older completed; academic/non-profit sponsor, so weighted down as a buyer",NCT05753267 NCT07820046 NCT07333716 NCT06213857 NCT05558761 NCT05561062 NCT07975864 NCT05574387 NCT05553704 NCT05781698 NCT05567068 NCT05575505
+10,Bristol-Myers Squibb,Industry,5.5,1,0,6,2022-05-30,1 trial running now (1 recruiting); plus 5 older completed,NCT01294410 NCT04613518 NCT00656890 NCT04877990 NCT03934216 NCT05076175
+11,Accro Bioscience (Suzhou) Limited,Industry,5.0,1,1,2,2026-09-10,"1 trial running now (1 recruiting); 1 finished in the last 2 years, so a next trial is likely being planned",NCT07755241 NCT07083193
+12,Boehringer Ingelheim,Industry,5.0,1,0,5,2024-12-11,1 trial running now (1 recruiting); plus 4 older completed,NCT03482635 NCT03123120 NCT03648541 NCT03100864 NCT06636656
+13,Abivax S.A.,Industry,5.0,1,0,5,2021-12-03,1 trial running now; plus 4 older completed,NCT04023396 NCT05177835 NCT03368118 NCT03093259 NCT03760003
+14,"Genentech, Inc.",Industry,4.5,1,0,6,2025-09-29,1 trial running now (1 recruiting); plus 3 older completed,NCT01461317 NCT03558152 NCT06137183 NCT03650413 NCT01336465 NCT06979336
+15,Teva Branded Pharmaceutical Products R&D LLC,Industry,3.5,1,0,2,2023-01-11,1 trial running now; plus 1 older completed,NCT05668013 NCT05499130
+16,Palisade Bio,Industry,3.0,1,0,1,2026-08-28,1 trial running now (1 recruiting),NCT07845487
+17,"Nanjing Immunophage Biotech Co., Ltd",Industry,3.0,1,0,1,2026-08-27,1 trial running now (1 recruiting),NCT07535489
+18,"Pyrotech Therapeutics, Inc.",Industry,3.0,1,0,1,2026-08,1 trial running now,NCT07747155
+19,"Metagen Therapeutics, Inc.",Industry,3.0,1,0,1,2026-07-09,1 trial running now (1 recruiting),NCT07913347
+20,"Innatus Therapeutics (Shanghai) Co., Ltd.",Industry,3.0,1,0,1,2026-06-11,1 trial running now (1 recruiting),NCT07692165
+21,Athos Therapeutics Inc,Industry,3.0,1,0,1,2026-04-30,1 trial running now (1 recruiting),NCT07513181
+22,MRM Health NV,Industry,3.0,1,0,1,2026-04-03,1 trial running now (1 recruiting),NCT07296315
+23,Mage Biologics,Industry,3.0,1,0,1,2026-04-01,1 trial running now (1 recruiting),NCT07374471
+24,"Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",Industry,3.0,1,0,1,2026-03-28,1 trial running now (1 recruiting),NCT07507513
+25,Merck Sharp & Dohme LLC,Industry,3.0,1,0,1,2026-03-24,1 trial running now (1 recruiting),NCT07463183
+26,"Haisco Pharmaceutical Group Co., Ltd.",Industry,3.0,1,0,1,2026-02-03,1 trial running now (1 recruiting),NCT07335055
+27,InSilico Medicine Hong Kong Limited,Industry,3.0,1,0,1,2025-12-10,1 trial running now (1 recruiting),NCT07265570
+28,"Guangdong Hengrui Pharmaceutical Co., Ltd",Industry,3.0,1,0,1,2025-12-01,1 trial running now,NCT07232576
+29,"Shandong Suncadia Medicine Co., Ltd.",Industry,3.0,1,0,1,2025-10-17,1 trial running now (1 recruiting),NCT07229950
+30,Biocad,Industry,3.0,1,0,1,2025-08-14,1 trial running now (1 recruiting),NCT07080034
+31,"Mirador Therapeutics, Inc.",Industry,3.0,1,0,1,2025-06-26,1 trial running now (1 recruiting),NCT07113522
+32,"Odyssey Therapeutics, Inc.",Industry,3.0,1,0,1,2025-06-02,1 trial running now (1 recruiting),NCT06850727
+33,"InventisBio Co., Ltd",Industry,3.0,1,0,1,2025-05-22,1 trial running now,NCT07035041
+34,Jina Pharmaceuticals Inc.,Industry,3.0,1,0,1,2025-04,1 trial running now,NCT06867042
+35,"Xencor, Inc.",Industry,3.0,1,0,1,2024-10-10,1 trial running now (1 recruiting),NCT06619990
+36,AltruBio Inc.,Industry,3.0,1,0,2,2023-12-04,1 trial running now,NCT06109441 NCT03298022
+37,"AnaptysBio, Inc.",Industry,3.0,1,0,1,2023-12-04,1 trial running now,NCT06127043
+38,"Ganzhou Hemay Pharmaceutical Co., Ltd",Industry,3.0,1,0,1,2022-11-08,1 trial running now,NCT05486104
+39,"Palatin Technologies, Inc",Industry,3.0,1,0,1,2022-09-15,1 trial running now,NCT05466890
+40,Innovent Biologics (Suzhou) Co. Ltd.,Industry,2.0,0,1,1,2022-07-01,"1 finished in the last 2 years, so a next trial is likely being planned",NCT05377580
+41,BioGaia Pharma AB,Industry,2.0,0,1,1,2022-02-09,"1 finished in the last 2 years, so a next trial is likely being planned",NCT05118919
+42,"Prometheus Biosciences, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",Industry,2.0,0,1,1,2021-07-14,"1 finished in the last 2 years, so a next trial is likely being planned",NCT04996797
+43,OSE Immunotherapeutics,Industry,2.0,0,1,1,2020-10-02,"1 finished in the last 2 years, so a next trial is likely being planned",NCT04882007
+44,Assistance Publique - Hôpitaux de Paris,Academic/other,1.62,2,0,3,2026-09-09,"2 trials running now (1 recruiting); plus 1 older completed; academic/non-profit sponsor, so weighted down as a buyer",NCT01988506 NCT05202990 NCT07300553
+45,Brigham and Women's Hospital,Academic/other,1.62,2,0,3,2025-09-30,"2 trials running now (2 recruiting); plus 1 older completed; academic/non-profit sponsor, so weighted down as a buyer",NCT06420492 NCT06420375 NCT01287195
+46,"Muhammad N Aslam, MD",Academic/other,1.5,2,0,2,2026-11,"2 trials running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07501078 NCT03869905
+47,McMaster University,Academic/other,1.5,2,0,2,2026-06-17,"2 trials running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07341282 NCT04925973
+48,Northwestern University,Academic/other,1.5,2,0,2,2026-04-29,"2 trials running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT04767984 NCT07427017
+49,University Medical Center Groningen,Academic/other,1.5,2,0,3,2026-01-15,"2 trials running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT06117423 NCT07258641 NCT06606808
+50,Alexandria University,Academic/other,1.5,2,0,2,2025-07-15,"2 trials running now (2 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT06993974 NCT07064707
+51,Mostafa Bahaa,Academic/other,1.5,0,3,3,2024-01-22,"3 finished in the last 2 years, so a next trial is likely being planned; academic/non-profit sponsor, so weighted down as a buyer",NCT06201793 NCT05986136 NCT05988528
+52,Fondazione Policlinico Universitario Agostino Gemelli IRCCS,Academic/other,1.5,2,0,2,2023-09-23,"2 trials running now (2 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT05739864 NCT06071312
+53,Lakefront Biotherapeutics NV,Industry,1.5,0,0,3,2020-10-05,"No live trials, 3 past trials, latest started 2020",NCT02337608 NCT01829321 NCT04577794
+54,Shire,Industry,1.5,0,0,3,2013-03-18,"No live trials, 3 past trials, latest started 2013",NCT01620255 NCT01771809 NCT00545389
+55,Facet Biotech,Industry,1.5,0,0,5,2006-08,"No live trials, 5 past trials, latest started 2006",NCT00279422 NCT00073047 NCT00267306 NCT00279435 NCT00032305
+56,Amgen,Industry,1.0,0,0,4,2023-04-28,"No live trials, 4 past trials, latest started 2023",NCT04987307 NCT05672199 NCT02289417 NCT01694485
+57,AstraZeneca,Industry,1.0,0,0,4,2020-03-03,"No live trials, 4 past trials, latest started 2020",NCT01959165 NCT04277546 NCT01482884 NCT03616821
+58,GlaxoSmithKline,Industry,1.0,0,0,5,2019-05-06,"No live trials, 5 past trials, latest started 2019",NCT01658605 NCT01036022 NCT03893565 NCT00748410 NCT02903966
+59,Arena Pharmaceuticals,Industry,1.0,0,0,2,2016-01-25,"No live trials, 2 past trials, latest started 2016",NCT02447302 NCT02536404
+60,Celgene,Industry,1.0,0,0,2,2015-12-14,"No live trials, 2 past trials, latest started 2015",NCT02601300 NCT01647516
+61,Cosmo Technologies Ltd,Industry,1.0,0,0,2,2012-01,"No live trials, 2 past trials, latest started 2012",NCT01520324 NCT00867438
+62,Nordisk Rebalance A/S,Industry,1.0,0,0,2,2010-08,"No live trials, 2 past trials, latest started 2010",NCT01245465 NCT01193894
+63,"Millennium Pharmaceuticals, Inc.",Industry,1.0,0,0,2,2007-12,"No live trials, 2 past trials, latest started 2007",NCT00619489 NCT01177228
+64,"Ionis Pharmaceuticals, Inc.",Industry,1.0,0,0,2,2003-04-03,"No live trials, 2 past trials, latest started 2003",NCT00063830 NCT00063414
+65,University of Alberta,Academic/other,0.88,1,0,2,2022-06-03,"1 trial running now (1 recruiting); plus 1 older completed; academic/non-profit sponsor, so weighted down as a buyer",NCT05327790 NCT02227342
+66,University of Minnesota,Academic/other,0.75,1,0,1,2027-02-01,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT07984795
+67,Tampere University Hospital,Academic/other,0.75,1,0,1,2026-10-01,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT07646223
+68,Radboud University Medical Center,Academic/other,0.75,1,0,1,2026-08-03,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07582458
+69,Allama Iqbal Medical College,Academic/other,0.75,1,0,1,2026-08,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT07786389
+70,Imperial College London,Academic/other,0.75,1,0,1,2026-05-05,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07295834
+71,First Affiliated Hospital of Kunming Medical University,Academic/other,0.75,1,0,1,2026-02-03,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07814456
+72,Ihab Elsayed Hassan,Academic/other,0.75,1,0,1,2026-01-20,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07349472
+73,"Asian Institute of Gastroenterology, India",Academic/other,0.75,1,0,1,2026-01-01,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT07297069
+74,Diwakar Davar,Academic/other,0.75,1,0,1,2025-11-04,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT07223424
+75,University of Edinburgh,Academic/other,0.75,1,0,2,2025-09-01,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT04276740 NCT05539625
+76,"Guangzhou Zhiyi Biotechnology Co., Ltd.",Academic/other,0.75,1,0,1,2025-07-01,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT06725017
+77,Medical University of Lodz,Academic/other,0.75,1,0,1,2025-02-17,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT06453317
+78,University Hospital Schleswig-Holstein,Academic/other,0.75,1,0,1,2024-09-12,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT06488625
+79,The Second Hospital of Nanjing Medical University,Academic/other,0.75,1,0,2,2024-05-01,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT06421818 NCT01790061
+80,Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA),Academic/other,0.75,0,1,4,2024-04-03,"1 finished in the last 2 years, so a next trial is likely being planned; plus 2 older completed; academic/non-profit sponsor, so weighted down as a buyer",NCT05998213 NCT01837615 NCT01650038 NCT06604273
+81,Odense University Hospital,Academic/other,0.75,1,0,1,2023-12-13,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT04924270
+82,Seoul National University Hospital,Academic/other,0.75,1,0,1,2023-07-19,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT07154784
+83,Children's Hospital Los Angeles,Academic/other,0.75,1,0,1,2022-06-29,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT05218850
+84,Icahn School of Medicine at Mount Sinai,Academic/other,0.75,1,0,1,2022-06-10,"1 trial running now; academic/non-profit sponsor, so weighted down as a buyer",NCT05119140
+85,"University of California, San Diego",Academic/other,0.75,1,0,1,2020-12-18,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT04721873
+86,"The University of Texas Health Science Center, Houston",Academic/other,0.75,1,0,1,2020-09-14,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT04373473
+87,Guangzhou First People's Hospital,Academic/other,0.75,1,0,1,2019-01-20,"1 trial running now (1 recruiting); academic/non-profit sponsor, so weighted down as a buyer",NCT03804931
+88,Benha University,Academic/other,0.5,0,1,1,2025-02-22,"1 finished in the last 2 years, so a next trial is likely being planned; academic/non-profit sponsor, so weighted down as a buyer",NCT07370220
+89,National Nutrition and Food Technology Institute,Academic/other,0.5,0,1,1,2024-04-20,"1 finished in the last 2 years, so a next trial is likely being planned; academic/non-profit sponsor, so weighted down as a buyer",NCT06351696
+90,Zydus Lifesciences Limited,Industry,0.5,0,0,1,2024-04-08,"No live trials, 1 past trial, latest started 2024",NCT06398808
+91,"Shanghai Pharmaceuticals Holding Co., Ltd",Industry,0.5,0,0,1,2023-06-19,"No live trials, 1 past trial, latest started 2023",NCT05770609
+92,"Bausch Health Americas, Inc.",Industry,0.5,0,0,1,2021-09-29,"No live trials, 1 past trial, latest started 2021",NCT04857112
+93,"Bridge Biotherapeutics, Inc.",Industry,0.5,0,0,2,2021-06-11,"No live trials, 2 past trials, latest started 2021",NCT04596293 NCT03800420
+94,Applied Molecular Transport,Industry,0.5,0,0,2,2021-02-05,"No live trials, 2 past trials, latest started 2021",NCT05372939 NCT04583358
+95,Oncostellae S.L,Industry,0.5,0,0,1,2020-09-16,"No live trials, 1 past trial, latest started 2020",NCT04353791
+96,"Protagonist Therapeutics, Inc.",Industry,0.5,0,0,2,2020-08-05,"No live trials, 2 past trials, latest started 2020",NCT04504383 NCT02895100
+97,Novartis Pharmaceuticals,Industry,0.5,0,0,3,2020-02-03,"No live trials, 3 past trials, latest started 2020",NCT04074590 NCT00572585 NCT01375179
+98,Hoffmann-La Roche,Industry,0.5,0,0,1,2019-12-19,"No live trials, 1 past trial, latest started 2019",NCT04090411
+99,"Children's Hospital Medical Center, Cincinnati",Academic/other,0.5,0,1,2,2019-09-20,"1 finished in the last 2 years, so a next trial is likely being planned; academic/non-profit sponsor, so weighted down as a buyer",NCT00895336 NCT03847467
+100,NImmune Biopharma,Industry,0.5,0,0,1,2019-08-14,"No live trials, 1 past trial, latest started 2019",NCT03861143
+101,Reistone Biopharma Company Limited,Industry,0.5,0,0,1,2019-04-13,"No live trials, 1 past trial, latest started 2019",NCT03675477
+102,Connect Biopharm LLC,Industry,0.5,0,0,1,2019-02-27,"No live trials, 1 past trial, latest started 2019",NCT04700449
+103,Palobiofarma SL,Industry,0.5,0,0,1,2018-07-01,"No live trials, 1 past trial, latest started 2018",NCT03773952
+104,ParaTech A/S,Industry,0.5,0,0,1,2018-05-04,"No live trials, 1 past trial, latest started 2018",NCT03565939
+105,I-Mab Biopharma HongKong Limited,Industry,0.5,0,0,1,2018-02-06,"No live trials, 1 past trial, latest started 2018",NCT03235752
+106,InDex Pharmaceuticals,Industry,0.5,0,0,1,2017-06-21,"No live trials, 1 past trial, latest started 2017",NCT03178669
+107,"EA Pharma Co., Ltd.",Industry,0.5,0,0,1,2016-11-28,"No live trials, 1 past trial, latest started 2016",NCT03018054
+108,Lycera Corp.,Industry,0.5,0,0,2,2016-11-01,"No live trials, 2 past trials, latest started 2016",NCT02764229 NCT02762500
+109,"Telavant, Inc.",Industry,0.5,0,0,1,2016-10-26,"No live trials, 1 past trial, latest started 2016",NCT02840721
+110,Topivert Pharma Ltd,Industry,0.5,0,0,1,2016-09,"No live trials, 1 past trial, latest started 2016",NCT02888379
+111,"Kyowa Kirin, Inc.",Industry,0.5,0,0,1,2016-06,"No live trials, 1 past trial, latest started 2016",NCT02647866
+112,Qu Biologics Inc.,Industry,0.5,0,0,1,2015-07,"No live trials, 1 past trial, latest started 2015",NCT02426372
+113,Sterna Biologicals GmbH & Co. KG,Industry,0.5,0,0,1,2014-04,"No live trials, 1 past trial, latest started 2014",NCT02129439
+114,Vascular Biogenics Ltd. operating as VBL Therapeutics,Industry,0.5,0,0,1,2013-01,"No live trials, 1 past trial, latest started 2013",NCT01839214
+115,Telsar Pharma Inc.,Industry,0.5,0,0,1,2012-07,"No live trials, 1 past trial, latest started 2012",NCT01612039
+116,GW Research Ltd,Industry,0.5,0,0,1,2012-05-09,"No live trials, 1 past trial, latest started 2012",NCT01562314
+117,"BioLineRx, Ltd.",Industry,0.5,0,0,1,2012-03,"No live trials, 1 past trial, latest started 2012",NCT01506362
+118,Lexicon Pharmaceuticals,Industry,0.5,0,0,1,2012-01-30,"No live trials, 1 past trial, latest started 2012",NCT01456052
+119,PurGenesis Technologies Inc.,Industry,0.5,0,0,1,2010-06-01,"No live trials, 1 past trial, latest started 2010",NCT01149707
+120,Sigmoid Pharma,Industry,0.5,0,0,1,2010-03,"No live trials, 1 past trial, latest started 2010",NCT01033305
+121,Palau Pharma S.L.U.,Industry,0.5,0,0,1,2008-12,"No live trials, 1 past trial, latest started 2008",NCT00808977
+122,ActoGeniX N.V.,Industry,0.5,0,0,1,2008-07,"No live trials, 1 past trial, latest started 2008",NCT00729872
+123,Prometheus Laboratories,Industry,0.5,0,0,1,2008-05,"No live trials, 1 past trial, latest started 2008",NCT00676832
+124,Biogen,Industry,0.5,0,0,1,2008-05,"No live trials, 1 past trial, latest started 2008",NCT00616434
+125,Hutchison Medipharma Limited,Industry,0.5,0,0,1,2008-02-07,"No live trials, 1 past trial, latest started 2008",NCT00659802
+126,Harbor Therapeutics,Industry,0.5,0,0,1,2008-02,"No live trials, 1 past trial, latest started 2008",NCT00628433
+127,Cerimon Pharmaceuticals,Industry,0.5,0,0,2,2007-07,"No live trials, 2 past trials, latest started 2007",NCT01061996 NCT00430898
+128,"Otsuka Pharmaceutical Co., Ltd.",Industry,0.5,0,0,2,2007-06,"No live trials, 2 past trials, latest started 2007",NCT00317356 NCT00463151
+129,sigma-tau i.f.r. S.p.A.,Industry,0.5,0,0,1,2006-05,"No live trials, 1 past trial, latest started 2006",NCT01026857
+130,AM-Pharma,Industry,0.5,0,0,1,2006-05,"No live trials, 1 past trial, latest started 2006",NCT00727324
+131,Quince Therapeutics S.p.A.,Industry,0.5,0,0,1,2003-07-22,"No live trials, 1 past trial, latest started 2003",NCT01171807
+132,EMD Serono,Industry,0.5,0,0,1,2001-12,"No live trials, 1 past trial, latest started 2001",NCT00303381
+133,Incara Pharmaceuticals,Industry,0.5,0,0,1,2001-01,"No live trials, 1 past trial, latest started 2001",NCT00033943
+134,Hamilton Health Sciences Corporation,Academic/other,0.25,0,0,2,2016-05,"No live trials, 2 past trials, latest started 2016; academic/non-profit sponsor, so weighted down as a buyer",NCT01545908 NCT02606032
+135,Heidelberg University,Academic/other,0.25,0,0,3,2003-04,"No live trials, 3 past trials, latest started 2003; academic/non-profit sponsor, so weighted down as a buyer",NCT00259545 NCT00259558 NCT00259571
+136,Mohammed Bin Rashid University of Medicine and Health Sciences,Academic/other,0.12,0,0,1,2022-02-19,"No live trials, 1 past trial, latest started 2022; academic/non-profit sponsor, so weighted down as a buyer",NCT05194007
+137,James Varani,Academic/other,0.12,0,0,1,2021-11-02,"No live trials, 1 past trial, latest started 2021; academic/non-profit sponsor, so weighted down as a buyer",NCT04855799
+138,Weill Medical College of Cornell University,Academic/other,0.12,0,0,1,2020-01-31,"No live trials, 1 past trial, latest started 2020; academic/non-profit sponsor, so weighted down as a buyer",NCT03998488
+139,University of Jordan,Academic/other,0.12,0,0,1,2020-01-15,"No live trials, 1 past trial, latest started 2020; academic/non-profit sponsor, so weighted down as a buyer",NCT04223479
+140,San Giovanni Addolorata Hospital,Academic/other,0.12,0,0,1,2019-09-30,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT04102852
+141,Sheba Medical Center,Academic/other,0.12,0,0,1,2019-05-29,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT03720002
+142,"Post Graduate Institute of Medical Education and Research, Chandigarh",Academic/other,0.12,0,0,1,2019-04-01,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT03794765
+143,University of Zurich,Academic/other,0.12,0,0,1,2019-04-01,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT04000139
+144,"University Hospital, Ghent",Academic/other,0.12,0,0,1,2018-12-06,"No live trials, 1 past trial, latest started 2018; academic/non-profit sponsor, so weighted down as a buyer",NCT03574948
+145,Asan Foundation,Academic/other,0.12,0,0,1,2018-08-14,"No live trials, 1 past trial, latest started 2018; academic/non-profit sponsor, so weighted down as a buyer",NCT03546868
+146,Helsinki University Central Hospital,Academic/other,0.12,0,0,1,2018-02-27,"No live trials, 1 past trial, latest started 2018; academic/non-profit sponsor, so weighted down as a buyer",NCT03378921
+147,Centre Hospitalier Universitaire de Saint Etienne,Academic/other,0.12,0,0,1,2017-11-21,"No live trials, 1 past trial, latest started 2017; academic/non-profit sponsor, so weighted down as a buyer",NCT03182166
+148,Dartmouth-Hitchcock Medical Center,Academic/other,0.12,0,0,2,2017-09-07,"No live trials, 2 past trials, latest started 2017; academic/non-profit sponsor, so weighted down as a buyer",NCT02144350 NCT03494764
+149,Institute for Clinical and Experimental Medicine,Academic/other,0.12,0,0,1,2017-06-19,"No live trials, 1 past trial, latest started 2017; academic/non-profit sponsor, so weighted down as a buyer",NCT03104036
+150,Alice Højer Christensen,Academic/other,0.12,0,0,1,2017-02-01,"No live trials, 1 past trial, latest started 2017; academic/non-profit sponsor, so weighted down as a buyer",NCT03711006
+151,Stacy A. Kahn,Academic/other,0.12,0,0,1,2015-11,"No live trials, 1 past trial, latest started 2015; academic/non-profit sponsor, so weighted down as a buyer",NCT02330653
+152,Virginia O. Shaffer,Academic/other,0.12,0,0,1,2014-07,"No live trials, 1 past trial, latest started 2014; academic/non-profit sponsor, so weighted down as a buyer",NCT02049502
+153,National Institute of Allergy and Infectious Diseases (NIAID),Academic/other,0.12,0,0,2,2013-11,"No live trials, 2 past trials, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT01953354 NCT00048347
+154,The University of New South Wales,Academic/other,0.12,0,0,1,2013-11,"No live trials, 1 past trial, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT01896635
+155,"University of North Carolina, Chapel Hill",Academic/other,0.12,0,0,1,2012-02,"No live trials, 1 past trial, latest started 2012; academic/non-profit sponsor, so weighted down as a buyer",NCT01393405
+156,Oslo University Hospital,Academic/other,0.12,0,0,1,2011-12,"No live trials, 1 past trial, latest started 2011; academic/non-profit sponsor, so weighted down as a buyer",NCT01496053
+157,University of Washington,Academic/other,0.12,0,0,1,2010-12-01,"No live trials, 1 past trial, latest started 2010; academic/non-profit sponsor, so weighted down as a buyer",NCT01090154
+158,Meir Medical Center,Academic/other,0.12,0,0,2,2010-01,"No live trials, 2 past trials, latest started 2010; academic/non-profit sponsor, so weighted down as a buyer",NCT01037322 NCT01040910
+159,VA Palo Alto Health Care System,Academic/other,0.12,0,0,1,2009-10,"No live trials, 1 past trial, latest started 2009; academic/non-profit sponsor, so weighted down as a buyer",NCT01296841
+160,University of Louisville,Academic/other,0.12,0,0,1,2008-03,"No live trials, 1 past trial, latest started 2008; academic/non-profit sponsor, so weighted down as a buyer",NCT00718094
+161,Centre Hospitalier Universitaire de Besancon,Academic/other,0.12,0,0,1,2007-09,"No live trials, 1 past trial, latest started 2007; academic/non-profit sponsor, so weighted down as a buyer",NCT00498589
+162,Royal Liverpool University Hospital,Academic/other,0.12,0,0,1,2004-04,"No live trials, 1 past trial, latest started 2004; academic/non-profit sponsor, so weighted down as a buyer",NCT00261118
+163,James Lewis,Academic/other,0.12,0,0,1,2002-09,"No live trials, 1 past trial, latest started 2002; academic/non-profit sponsor, so weighted down as a buyer",NCT00065065
+164,National Center for Research Resources (NCRR),Academic/other,0.12,0,0,1,1996-06,"No live trials, 1 past trial, latest started 1996; academic/non-profit sponsor, so weighted down as a buyer",NCT00004810
+165,The Second Affiliated Hospital of Anhui University of Traditional Chinese Medicine,Academic/other,0.0,0,0,1,2024-10-30,"No live trials, 1 past trial, latest started 2024; academic/non-profit sponsor, so weighted down as a buyer",NCT06667934
+166,"Curacle Co., Ltd.",Industry,0.0,0,0,1,2024-06-01,"No live trials, 1 past trial, latest started 2024",NCT05907330
+167,Joshua Korzenik,Academic/other,0.0,0,0,1,2024-01,"No live trials, 1 past trial, latest started 2024; academic/non-profit sponsor, so weighted down as a buyer",NCT04259060
+168,Dalia Lartey,Academic/other,0.0,0,0,1,2023-08-31,"No live trials, 1 past trial, latest started 2023; academic/non-profit sponsor, so weighted down as a buyer",NCT06604260
+169,"Vedanta Biosciences, Inc.",Industry,0.0,0,0,1,2023-05-08,"No live trials, 1 past trial, latest started 2023",NCT05370885
+170,Shiraz University of Medical Sciences,Academic/other,0.0,0,0,1,2023-05,"No live trials, 1 past trial, latest started 2023; academic/non-profit sponsor, so weighted down as a buyer",NCT05117749
+171,CannaMore Biotechs,Industry,0.0,0,0,1,2023-03-01,"No live trials, 1 past trial, latest started 2023",NCT06353828
+172,"TLL Pharmaceutical, LLC",Industry,0.0,0,0,1,2022-12-30,"No live trials, 1 past trial, latest started 2022",NCT05121402
+173,Assiut University,Academic/other,0.0,0,0,1,2022-06,"No live trials, 1 past trial, latest started 2022; academic/non-profit sponsor, so weighted down as a buyer",NCT05341401
+174,Shanghai Pharma Biotherapeutics USA Inc.,Industry,0.0,0,0,1,2022-03-21,"No live trials, 1 past trial, latest started 2022",NCT05019742
+175,University of British Columbia,Academic/other,0.0,0,0,1,2022-03,"No live trials, 1 past trial, latest started 2022; academic/non-profit sponsor, so weighted down as a buyer",NCT04202211
+176,KoBioLabs,Industry,0.0,0,0,1,2022-01-14,"No live trials, 1 past trial, latest started 2022",NCT04898348
+177,Oppilan Pharma Ltd,Industry,0.0,0,0,1,2021-11-30,"No live trials, 1 past trial, latest started 2021",NCT05156125
+178,Sadat City University,Academic/other,0.0,0,0,1,2021-10-01,"No live trials, 1 past trial, latest started 2021; academic/non-profit sponsor, so weighted down as a buyer",NCT05058417
+179,Zealand University Hospital,Academic/other,0.0,0,0,1,2021-09-06,"No live trials, 1 past trial, latest started 2021; academic/non-profit sponsor, so weighted down as a buyer",NCT04979832
+180,Nektar Therapeutics,Industry,0.0,0,0,1,2021-03-22,"No live trials, 1 past trial, latest started 2021",NCT04677179
+181,National Hepatology & Tropical Medicine Research Institute,Academic/other,0.0,0,0,1,2021-02-07,"No live trials, 1 past trial, latest started 2021; academic/non-profit sponsor, so weighted down as a buyer",NCT04750135
+182,The Cleveland Clinic,Academic/other,0.0,0,0,1,2020-11-10,"No live trials, 1 past trial, latest started 2020; academic/non-profit sponsor, so weighted down as a buyer",NCT04543994
+183,Universitaire Ziekenhuizen KU Leuven,Academic/other,0.0,0,0,1,2020-10-22,"No live trials, 1 past trial, latest started 2020; academic/non-profit sponsor, so weighted down as a buyer",NCT04883840
+184,"GB004, Inc.",Industry,0.0,0,0,1,2020-10-19,"No live trials, 1 past trial, latest started 2020",NCT04556383
+185,"ReveraGen BioPharma, Inc.",Industry,0.0,0,0,1,2020-09-01,"No live trials, 1 past trial, latest started 2020",NCT04348890
+186,Theravance Biopharma,Industry,0.0,0,0,2,2020-07-23,"No live trials, 2 past trials, latest started 2020",NCT03758443 NCT03920254
+187,LG Chem,Industry,0.0,0,0,1,2020-04,"No live trials, 1 past trial, latest started 2020",NCT04096573
+188,Stanford University,Academic/other,0.0,0,0,1,2019-08-26,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT03724175
+189,"Tianjin Hemay Pharmaceutical Co., Ltd",Industry,0.0,0,0,1,2019-08-13,"No live trials, 1 past trial, latest started 2019",NCT03977480
+190,Fakultas Kedokteran Universitas Indonesia,Academic/other,0.0,0,0,1,2019-08,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT04029649
+191,Wolfson Medical Center,Academic/other,0.0,0,0,1,2019-07-25,"No live trials, 1 past trial, latest started 2019; academic/non-profit sponsor, so weighted down as a buyer",NCT03986996
+192,Sublimity Therapeutics Holdco Limited,Industry,0.0,0,0,1,2019-01-24,"No live trials, 1 past trial, latest started 2019",NCT03844932
+193,"Seres Therapeutics, Inc.",Industry,0.0,0,0,1,2018-12-19,"No live trials, 1 past trial, latest started 2018",NCT03759041
+194,"OMNI Medical Services, LLC",Academic/other,0.0,0,0,1,2018-12-01,"No live trials, 1 past trial, latest started 2018; academic/non-profit sponsor, so weighted down as a buyer",NCT03944447
+195,Incyte Corporation,Industry,0.0,0,0,1,2018-09-20,"No live trials, 1 past trial, latest started 2018",NCT03627052
+196,Assaf-Harofeh Medical Center,Academic/other,0.0,0,0,2,2018-08,"No live trials, 2 past trials, latest started 2018; academic/non-profit sponsor, so weighted down as a buyer",NCT03582969 NCT03273465
+197,Liaocheng People's Hospital,Academic/other,0.0,0,0,1,2018-07-01,"No live trials, 1 past trial, latest started 2018; academic/non-profit sponsor, so weighted down as a buyer",NCT03609905
+198,Entero Therapeutics,Industry,0.0,0,0,1,2018-05-15,"No live trials, 1 past trial, latest started 2018",NCT03521232
+199,Immunic AG,Industry,0.0,0,0,1,2018-03-15,"No live trials, 1 past trial, latest started 2018",NCT03341962
+200,Uppsala University,Academic/other,0.0,0,0,1,2017-01-01,"No live trials, 1 past trial, latest started 2017; academic/non-profit sponsor, so weighted down as a buyer",NCT03798210
+201,PPM Services S.A.,Academic/other,0.0,0,0,1,2016-11-28,"No live trials, 1 past trial, latest started 2016; academic/non-profit sponsor, so weighted down as a buyer",NCT02808390
+202,Protalix,Industry,0.0,0,0,1,2016-09,"No live trials, 1 past trial, latest started 2016",NCT02768974
+203,First Affiliated Hospital of Chengdu Medical College,Academic/other,0.0,0,0,1,2016-07,"No live trials, 1 past trial, latest started 2016; academic/non-profit sponsor, so weighted down as a buyer",NCT03016780
+204,"Alexion Pharmaceuticals, Inc.",Industry,0.0,0,0,1,2015-07-31,"No live trials, 1 past trial, latest started 2015",NCT01671956
+205,Tel-Aviv Sourasky Medical Center,Academic/other,0.0,0,0,1,2015-07,"No live trials, 1 past trial, latest started 2015; academic/non-profit sponsor, so weighted down as a buyer",NCT04434872
+206,Jun Liu,Academic/other,0.0,0,0,1,2015-05,"No live trials, 1 past trial, latest started 2015; academic/non-profit sponsor, so weighted down as a buyer",NCT02435160
+207,Affiliated Hospital to Academy of Military Medical Sciences,Academic/other,0.0,0,0,1,2015-05,"No live trials, 1 past trial, latest started 2015; academic/non-profit sponsor, so weighted down as a buyer",NCT02442037
+208,"Research Institute of Epidemiology, Microbiology and Infectious Diseases, Uzbekistan",Academic/other,0.0,0,0,1,2015-01-01,"No live trials, 1 past trial, latest started 2015; academic/non-profit sponsor, so weighted down as a buyer",NCT03441893
+209,Yanling Wei,Academic/other,0.0,0,0,1,2015-01,"No live trials, 1 past trial, latest started 2015; academic/non-profit sponsor, so weighted down as a buyer",NCT02335281
+210,Instituto de Investigación Hospital Universitario La Paz,Academic/other,0.0,0,0,1,2013-06,"No live trials, 1 past trial, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT01914887
+211,Alimentiv Inc.,Academic/other,0.0,0,0,1,2013-06,"No live trials, 1 past trial, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT01716039
+212,University Hospital of North Norway,Academic/other,0.0,0,0,1,2013-04,"No live trials, 1 past trial, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT01846026
+213,Santa Barbara Cottage Hospital,Academic/other,0.0,0,0,1,2013-03,"No live trials, 1 past trial, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT01810185
+214,"Jinling Hospital, China",Academic/other,0.0,0,0,1,2013-01,"No live trials, 1 past trial, latest started 2013; academic/non-profit sponsor, so weighted down as a buyer",NCT02922374
+215,Endeavor Health,Academic/other,0.0,0,0,1,2012-12,"No live trials, 1 past trial, latest started 2012; academic/non-profit sponsor, so weighted down as a buyer",NCT04032652
+216,Novo Nordisk A/S,Industry,0.0,0,0,1,2012-10,"No live trials, 1 past trial, latest started 2012",NCT01706159
+217,"Altheus Therapeutics, Inc.",Industry,0.0,0,0,1,2012-06,"No live trials, 1 past trial, latest started 2012",NCT01586533
+218,National Cancer Institute (NCI),Academic/other,0.0,0,0,1,2010-10,"No live trials, 1 past trial, latest started 2010; academic/non-profit sponsor, so weighted down as a buyer",NCT01111292
+219,Qingdao University,Academic/other,0.0,0,0,1,2010-09,"No live trials, 1 past trial, latest started 2010; academic/non-profit sponsor, so weighted down as a buyer",NCT01221428
+220,"Natrogen Therapeutics International, Inc",Industry,0.0,0,0,1,2010-07,"No live trials, 1 past trial, latest started 2010",NCT01216280
+221,Lipid Therapeutics GmbH,Industry,0.0,0,0,1,2009-12,"No live trials, 1 past trial, latest started 2009",NCT01011322
+222,"Ore Pharmaceuticals, Inc.",Industry,0.0,0,0,1,2009-12,"No live trials, 1 past trial, latest started 2009",NCT01039597
+223,Emory University,Academic/other,0.0,0,0,1,2009-01,"No live trials, 1 past trial, latest started 2009; academic/non-profit sponsor, so weighted down as a buyer",NCT00790478
+224,Haukeland University Hospital,Academic/other,0.0,0,0,1,2008-10,"No live trials, 1 past trial, latest started 2008; academic/non-profit sponsor, so weighted down as a buyer",NCT00751933
+225,"University of Maryland, Baltimore",Academic/other,0.0,0,0,1,2008-10,"No live trials, 1 past trial, latest started 2008; academic/non-profit sponsor, so weighted down as a buyer",NCT00805285
+226,Abbott,Industry,0.0,0,0,1,2006-04,"No live trials, 1 past trial, latest started 2006",NCT00307827
+227,"Kyoto University, Graduate School of Medicine",Academic/other,0.0,0,0,1,2006-02,"No live trials, 1 past trial, latest started 2006; academic/non-profit sponsor, so weighted down as a buyer",NCT00296556
+228,Herlev Hospital,Academic/other,0.0,0,0,1,2005-11,"No live trials, 1 past trial, latest started 2005; academic/non-profit sponsor, so weighted down as a buyer",NCT00309660
+229,Hvidovre University Hospital,Academic/other,0.0,0,0,1,2004-06,"No live trials, 1 past trial, latest started 2004; academic/non-profit sponsor, so weighted down as a buyer",NCT00268164
+230,Web,Academic/other,0.0,0,0,1,2002-09-30,"No live trials, 1 past trial, latest started 2002; academic/non-profit sponsor, so weighted down as a buyer",NCT00061282
+231,"University Health Network, Toronto",Academic/other,0.0,0,0,1,2002-06,"No live trials, 1 past trial, latest started 2002; academic/non-profit sponsor, so weighted down as a buyer",NCT00152841
+232,University College Cork,Academic/other,0.0,0,0,1,2002-01,"No live trials, 1 past trial, latest started 2002; academic/non-profit sponsor, so weighted down as a buyer",NCT00510978
